@@ -1,0 +1,44 @@
+#maintododiv {
+    border-radius: 10px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+    margin-top: 20px;
+    background-color: antiquewhite;
+    box-shadow: 2px 2px 2px 2px grey;
+}
+.todobody {
+    display: flex;
+    gap: 3px;
+
+}
+.todobody input {
+    padding: 10px 20px 10px 3px;
+    border: 0px;
+    border-radius: 5px;
+}
+.todoli {
+    margin-left: 30px;
+    margin-right: 20px;
+    padding-left: 0px;
+    text-align: justify;
+    text-shadow: 3px 3px 5px gray;
+}
+.btncls {
+    margin-left: 15px;
+    padding: 5px 12px;
+    background-color:aquamarine;
+    border: 0px;
+    color: black;
+    font-weight: bold;
+}
+.btncls:hover {
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+}
+.editbtn {
+    margin-left: 40px;
+}

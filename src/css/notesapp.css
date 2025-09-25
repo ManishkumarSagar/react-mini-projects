@@ -1,0 +1,41 @@
+#maintododiv {
+    border-radius: 10px;
+    width: 25%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 20px;
+    margin-top: 20px;
+    background-color: antiquewhite;
+    box-shadow: 2px 2px 2px 2px grey;
+}
+.todobody {
+    display: flex;
+    gap: 3px;
+
+}
+.todobody input {
+    padding: 10px 20px 10px 3px;
+    border: 0px;
+    border-radius: 5px;
+}
+.notesli {
+    margin-left: 30px;
+    margin-right: 20px;
+    padding-left: 0px;
+    text-align: justify;
+    text-shadow: 3px 3px 5px gray;
+}
+.delbtn {
+    margin-left: 30px;
+    background-color: aqua;
+    border-radius: 5px;
+    border: 0px;
+    padding: 4px 12px 4px 12px;
+    font-weight: bold;
+}
+.delbtn:hover {
+    color: red;
+}

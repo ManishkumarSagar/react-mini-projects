@@ -1,0 +1,24 @@
+#gitmaindiv {
+    width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    margin-top: 20px;
+    padding-bottom: 40px;
+    padding-top: 15px;
+    border-radius: 10px;
+    background-color: aquamarine;
+    box-shadow: 2px 2px 3px 3px gray;
+}
+.gitinputs input[type="text"] {
+    padding: 10px 40px 10px 5px;
+    border-radius: 5px;
+    border: 0px;
+}
+.gitinputs input[type="button"] {
+    padding: 10px 20px 10px 20px;
+    margin-left: 10px;
+    border: 0px;
+}
